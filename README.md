@@ -1,7 +1,10 @@
 # Kubernetes GitOps Policy Gate
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![Kubernetes Policy Gate — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/kubernetes-gitops-policy-gate)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 A deterministic, offline pre-deployment gate for Kubernetes JSON manifests. It demonstrates DevSecOps controls, workload hardening, machine-readable evidence and safe failure before deployment; it is not a replacement for admission control, schema validation or an image scanner.
 
@@ -49,6 +52,8 @@ The compliant fixture uses a synthetic image digest and is **not a deployable re
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `azure-pipelines.yml`
 - `examples/compliant.json`
 - `examples/noncompliant.json`
